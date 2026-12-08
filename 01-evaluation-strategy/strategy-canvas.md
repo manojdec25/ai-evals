@@ -12,7 +12,7 @@
 
 ## 2. Measurements, The Execution
 
-**User promise.** For VP-level strategists and product leaders at Fortune 500 companies, Ascend IQ promises to bring the B2B market intelligence so that insights you are looking for are readily available with simple prompts. The insights was built using the AI agents that provide them faster compared to traditional methods but also very reliable and in consumable formats. 
+**User promise.** For VP-level strategists and product leaders at Fortune 500 companies, Ascend IQ promises to bring the B2B market intelligence so that insights you are looking for are readily available with simple prompts. The insights were built using the AI agents that provide them faster compared to traditional methods but also very reliable and in consumable formats. 
 
 **Top 3 trust metrics:**
 - **Latency**, Response speed (P95 / P99). Slow kills engagement.
@@ -31,7 +31,7 @@ insights need to be based on facts and not fabricated
 ## 3. Strategic Trade-Offs, The Cost
 
 ### Trade-off 1 · Hallucination Rate ↔ UX Trust
-We prioritize Hallucination Rate over UX Trust because hallucination will be the first one to avoid to guarantee the UX Trust.
+We prioritize Hallucination Rate over UX Trust because a answer that is 100% factual is safer than a polished, confident answer that is based on fabricated data
 
 ### Trade-off 2 · Hallucination Rate ↔ Latency
 We prioritize Hallucination Rate over Latency because wrong or unrelated information will negatively impact the customer trust than taking a little longer to provide the insights.
